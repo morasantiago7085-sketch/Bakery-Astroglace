@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros - Astroglae</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="image.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><img src="image.png" alt="Astroglae Logo"> Astroglae</div>
+        <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html" class="active">Sobre Nosotros</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" class="btn btn-outline" style="padding: 5px 15px;">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section text-center">
+        <h1>Nuestra Historia</h1>
+        <p>Dos años creando magia con chocolate.</p>
+    </section>
+
+    <section class="section">
+        <div class="grid-2">
+            <div>
+                <img src="https://images.unsplash.com/photo-1511385348-a52b4a160dc2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Pastelería Fina" style="width:100%; border-radius:8px; border: 1px solid var(--color-accent);">
+            </div>
+            <div>
+                <h3>Sobre Astroglae</h3>
+                <p>Nacimos hace <strong>2 años</strong> con el sueño de llevar la alta pastelería y chocolatería a cada hogar. Nos distinguimos por el uso de técnicas modernas y sabores auténticos.</p>
+                <br>
+                <h3>El Fundador</h3>
+                <p><strong>Santiago</strong>, un apasionado estudiante de <strong>CESDE</strong> de 21 años, es el corazón creativo detrás de Astroglae. Su visión combina la tradición pastelera con la innovación estética.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: rgba(0,0,0,0.2); padding: var(--spacing-xl);">
+        <div class="grid-3 text-center">
+            <div class="card">
+                <i class="fa-solid fa-rocket" style="font-size: 2rem; color: var(--color-accent); margin-bottom: 10px;"></i>
+                <h3>Misión</h3>
+                <p>Crear momentos de felicidad inolvidables a través de experiencias sensoriales únicas con nuestros productos de chocolate y pastelería de alta calidad.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-eye" style="font-size: 2rem; color: var(--color-accent); margin-bottom: 10px;"></i>
+                <h3>Visión</h3>
+                <p>Ser reconocidos como la pastelería de referencia en innovación y diseño en Medellín, expandiendo nuestra dulzura a nuevos horizontes.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-heart" style="font-size: 2rem; color: var(--color-accent); margin-bottom: 10px;"></i>
+                <h3>Valores</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li>Calidad Superior</li>
+                    <li>Pasión por el Detalle</li>
+                    <li>Creatividad Constante</li>
+                    <li>Honestidad</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Astroglae</h4>
+                <p>Arte en Chocolate.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Enlaces</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+        <div style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.7; text-align: center;">
+            &copy; 2026 Astroglace.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            document.getElementById('nav-list').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
